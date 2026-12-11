@@ -95,6 +95,24 @@ a,button,summary{transition:opacity 180ms ease!important}
 @media(hover:hover){a:hover,button:not(:disabled):hover,summary:hover{opacity:.75!important}}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #843549;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){a,button,summary{transition:none!important}}
+</style><style id="portfolio-shared-design">
+:root{--portfolio-primary:#843549;--portfolio-cream:#fdf8f4;--portfolio-pink:#ffd9df;--portfolio-mauve:#eeeaf0}
+body{background-color:var(--portfolio-cream)}
+main{max-width:1920px!important;margin-left:auto!important;margin-right:auto!important;padding:128px 32px 96px!important}
+main h1{font-family:Newsreader,serif;font-size:48px!important;line-height:1.1!important;letter-spacing:-.025em!important;color:var(--portfolio-primary)}
+main h1 .underline{text-decoration-color:#ffd7e4}
+main .rounded-xl,main .rounded-3xl{border-radius:28px}
+main div.bg-white{border:1px solid #e6e2de}
+main [class~="bg-secondary-fixed"]{background-color:#ffd7e4}
+main [class~="bg-primary-fixed"]{background-color:var(--portfolio-pink)}
+main [class~="bg-tertiary-fixed"]{background-color:#f5dce8}
+main header>p,main header>div>p.mt-12{font-size:18px;line-height:1.7}
+nav{background:#fdf8f4e6!important;border-bottom:1px solid #84354908}
+nav a:focus-visible,main a:focus-visible,main button:focus-visible,footer a:focus-visible{outline:2px solid #843549;outline-offset:4px}
+main a.rounded-full{display:inline-block;text-align:center}
+@media(min-width:768px){main h1{font-size:72px!important}}
+@media(min-width:1024px){main h1{font-size:96px!important}}
+@media(max-width:767px){main .p-16{padding:28px!important}main .p-12{padding:30px!important}main .p-10{padding:28px!important}main .rounded-xl,main .rounded-3xl{border-radius:24px}footer{padding-left:24px!important;padding-right:24px!important}footer .gap-8{gap:20px}}
 </style></head>
 <body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
 <!-- TopNavBar -->

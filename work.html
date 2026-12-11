@@ -107,6 +107,24 @@ a,button,summary{transition:opacity 180ms ease!important}
 @media(hover:hover){a:hover,button:not(:disabled):hover,summary:hover{opacity:.75!important}}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #843549;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){a,button,summary{transition:none!important}}
+</style><style id="portfolio-shared-design">
+:root{--portfolio-primary:#843549;--portfolio-cream:#fdf8f4;--portfolio-pink:#ffd9df;--portfolio-mauve:#eeeaf0}
+body{background-color:var(--portfolio-cream)}
+main{max-width:1920px!important;margin-left:auto!important;margin-right:auto!important;padding:128px 32px 96px!important}
+main h1{font-family:Newsreader,serif;font-size:48px!important;line-height:1.1!important;letter-spacing:-.025em!important;color:var(--portfolio-primary)}
+main h1 .underline{text-decoration-color:#ffd7e4}
+main .rounded-xl,main .rounded-3xl{border-radius:28px}
+main div.bg-white{border:1px solid #e6e2de}
+main [class~="bg-secondary-fixed"]{background-color:#ffd7e4}
+main [class~="bg-primary-fixed"]{background-color:var(--portfolio-pink)}
+main [class~="bg-tertiary-fixed"]{background-color:#f5dce8}
+main header>p,main header>div>p.mt-12{font-size:18px;line-height:1.7}
+nav{background:#fdf8f4e6!important;border-bottom:1px solid #84354908}
+nav a:focus-visible,main a:focus-visible,main button:focus-visible,footer a:focus-visible{outline:2px solid #843549;outline-offset:4px}
+main a.rounded-full{display:inline-block;text-align:center}
+@media(min-width:768px){main h1{font-size:72px!important}}
+@media(min-width:1024px){main h1{font-size:96px!important}}
+@media(max-width:767px){main .p-16{padding:28px!important}main .p-12{padding:30px!important}main .p-10{padding:28px!important}main .rounded-xl,main .rounded-3xl{border-radius:24px}footer{padding-left:24px!important;padding-right:24px!important}footer .gap-8{gap:20px}}
 </style></head>
 <body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
 <!-- TopNavBar (Synchronized with SCREEN_62) -->
@@ -148,7 +166,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #84
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
 <div class="lg:col-span-8 group">
 <div class="relative overflow-hidden rounded-xl aspect-[16/9] bg-surface-container mb-8">
-<img alt="Valentine Campaign" class="w-full h-full object-cover transition-transform duration-700" data-alt="Luxurious velvet red background with soft cinematic lighting, featuring elegant gift boxes and silk ribbons in a high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp8y_WhKLYqDsLKiYmPxTojqEwXcmzRLZc1HzxlFHHDc0eghBqpNmN0umq0JPS7J2MU5LClBkfWIPeWw2c6sLw_9K91BqobR1AcJhGi6nd9vxsYmae9Gv_eIVLC6vlsV8EHkWbz_JfT7xlV709I1yROP0XZLmX4NO1sDNEek-6MZjX8OCr3cUBe2IxNGj-syjwRkzL41s7flVKgjdK00y5XwNjk-kygKiYMaf-SD3rdLH4fPxDQKpOh6l1Z4ub_D-nGzGiuW-7zYPZ">
+<img alt="Valentine Campaign" class="w-full h-full object-cover transition-transform duration-700" data-alt="Luxurious velvet red background with soft cinematic lighting, featuring elegant gift boxes and silk ribbons in a high-end editorial style" src="assets/content-image-03.png">
 <div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 transition-opacity duration-500"></div>
 </div>
 <div class="flex flex-wrap gap-3 mb-6">
@@ -196,7 +214,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #84
 <!-- Card 1 -->
 <div class="group">
 <div class="aspect-video overflow-hidden rounded-xl bg-surface-container mb-6">
-<img alt="Koreanshop Content" class="w-full h-full object-cover transition-transform duration-500" data-alt="Top down view of colorful Korean gourmet food products arranged neatly on a warm cream surface with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXgQWpBSH9NTMeY4gsfn9-8VCQAHVQEJvaw1wpGyImS5AQKPDMEeq1yzbgq1N9UhbcwhcRip4wnG5oqkBMRe4IlYxYbNoWCArjaO6wd7xTnqrWG_VB6BpwkdM7g1XLNbj71B_QSpcNQXiGjpbEGpw_iP98I9yAaqj9bvOCmzgc45-UNTO6Aab1NV1Yk2_h6EhFHOcIdXA_Nd0h9K5KXzDxhMA4DtjlPf7b4XEwCKil_VMJifME8zNHtKtKJixoALL8ZZ0qKvwxeyvu">
+<img alt="Koreanshop Content" class="w-full h-full object-cover transition-transform duration-500" data-alt="Top down view of colorful Korean gourmet food products arranged neatly on a warm cream surface with soft shadows" src="assets/content-image-04.png">
 </div>
 <div class="flex gap-2 mb-4">
 <span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">CRM</span>
@@ -208,7 +226,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #84
 <div class="flex justify-between items-center">
 <div class="text-xs font-label text-on-surface-variant">Role: <span class="font-bold">Content &amp; CRM Execution</span></div>
 </div>
-<span class="block text-center w-full py-3 border border-primary text-primary font-headline italic rounded-full" aria-label="Case study coming soon">Coming soon</span>
+<a class="block text-center w-full py-3 border border-primary text-primary font-headline italic rounded-full" href="koreanshop.html">View TikTok Content ↗</a>
 </div></div>
 </div>
 <!-- Card 2 -->
@@ -232,7 +250,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #84
 <!-- Card 3 -->
 <div class="group">
 <div class="aspect-video overflow-hidden rounded-xl bg-surface-container mb-6">
-<img alt="Twelve Food Truck" class="w-full h-full object-cover transition-transform duration-500" data-alt="Stylized night photo of a modern food truck with neon lights reflecting on wet pavement in a trendy urban setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCO3_kNo_rLWrP-xwDWD_SrIPAEsVkbVwrQXKmb6IYUrVyIKay3dOp3QZqjUvi1sPFqEI-JF6ygdzD0Up6ze8F3xAjE_8CtX8VzY9_7gh0rsIg8xB3U0pK8YssbI158mrc_-STmIqmcmGYXku3Zl02L3EX31-hVaHc54QKQzKzno35UHOO7eS9So2rSx_GeYJfFOxfMwtS6cnWxipHFfQ3fs2M3bHN9yMmvXAW1SsdiH2z2XTUm0F6Zs9Esuhyrzj0s4gAVpoljRzX">
+<img alt="Twelve Food Truck" class="w-full h-full object-cover transition-transform duration-500" data-alt="Stylized night photo of a modern food truck with neon lights reflecting on wet pavement in a trendy urban setting" src="assets/content-image-05.png">
 </div>
 <div class="flex gap-2 mb-4">
 <span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Launch</span>
@@ -253,7 +271,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #84
 <div class="absolute inset-0 bg-primary/5 flex items-center justify-center">
 <span class="material-symbols-outlined text-primary/20 text-8xl" style="font-variation-settings: &quot;FILL&quot; 1;">live_tv</span>
 </div>
-<img alt="Broadcast Content" class="w-full h-full object-cover transition-transform duration-500 opacity-80" data-alt="Cinematic studio environment with professional monitor screens displaying text and editing timelines in a dark, atmospheric setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBlk68MPaFrRlqZi6-vIH_NgTeE0FW_hFr6UACPCiWC0r8yuEVBhOeGCIHbYV1lkSFIRWYvj4ldAwp6otPE58fHEoX3GRzHl3mi92ok05BHx6p3l8LabjG8FVthqjALMLDtBfyUewY8Y7Ggp_ytnDHUysvJtN13TlMidgXFuuTRYhn9qzJI87w0lBOyaH2mdIOjBghA_AmeqqL9_urrd7zhs5CsuVrSmsMntdAyo2oeYPf5dlMMdaOmllwgqQ_hl9Bo-NPHQEhNDJH">
+<img alt="Broadcast Content" class="w-full h-full object-cover transition-transform duration-500 opacity-80" data-alt="Cinematic studio environment with professional monitor screens displaying text and editing timelines in a dark, atmospheric setting" src="assets/content-image-06.png">
 </div>
 <div class="flex gap-2 mb-4">
 <span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Content</span>
