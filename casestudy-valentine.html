@@ -99,15 +99,20 @@
 .portfolio-mobile-links{position:absolute;top:100%;left:0;right:0;background:#fdf8f4;padding:12px 32px 24px;box-shadow:0 12px 16px #0000000a}
 .portfolio-mobile-links a{display:block;padding:12px 0;text-decoration:none;color:#843549}
 @media(max-width:767px){.portfolio-mobile-nav{display:block}nav>a:first-child{font-size:clamp(16px,4.5vw,24px);white-space:nowrap}nav{gap:12px}}
+</style><style id="portfolio-interactions">
+a,button,summary{transition:opacity 180ms ease!important}
+@media(hover:hover){a:hover,button:not(:disabled):hover,summary:hover{opacity:.75!important}}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #843549;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){a,button,summary{transition:none!important}}
 </style></head>
 <body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
 <!-- TopNavBar (Synchronized with About page) -->
 <nav class="fixed top-0 w-full flex justify-between items-center px-8 py-6 bg-[#fdf8f4]/60 backdrop-blur-xl z-50">
 <a class="text-2xl font-bold font-headline text-primary tracking-tight" href="index.html">Miyeong (Aerin) Yun</a>
-<div class="hidden md:flex gap-10 items-center"><a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="index.html">About</a>
+<div class="hidden md:flex gap-10 items-center"><a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 transition-colors duration-300" href="index.html">About</a>
 <a class="font-body text-sm uppercase tracking-widest text-primary border-b-2 border-primary/20 pb-1" href="work.html">Work</a>
 
-<a class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all" href="contact.html">Contact</a></div>
+<a class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest transition-all" href="contact.html">Contact</a></div>
 
 <details class="portfolio-mobile-nav">
 <summary aria-label="Toggle navigation">Menu</summary>
@@ -322,19 +327,19 @@
 <h3 class="font-headline text-4xl text-primary mb-12 italic">Mailchimp Strategic Funnel</h3>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
 <div class="relative group">
-<div class="bg-white p-8 rounded-xl h-full border-t-4 border-primary shadow-sm hover:shadow-lg transition-shadow">
+<div class="bg-white p-8 rounded-xl h-full border-t-4 border-primary shadow-sm transition-shadow">
 <h5 class="font-headline text-2xl mb-4 text-primary">Phase 01: Launch</h5>
 <p class="font-body text-on-surface-variant text-sm">Announcement of 'Valentine Bundles' with early-bird discount codes to prime the audience.</p>
 </div>
 </div>
 <div class="relative group">
-<div class="bg-white p-8 rounded-xl h-full border-t-4 border-secondary shadow-sm hover:shadow-lg transition-shadow">
+<div class="bg-white p-8 rounded-xl h-full border-t-4 border-secondary shadow-sm transition-shadow">
 <h5 class="font-headline text-2xl mb-4 text-primary">Phase 02: Engage</h5>
 <p class="font-body text-on-surface-variant text-sm">Story-driven content focusing on 'The Art of Gifting' – personalized recommendations.</p>
 </div>
 </div>
 <div class="relative group">
-<div class="bg-white p-8 rounded-xl h-full border-t-4 border-primary-container shadow-sm hover:shadow-lg transition-shadow">
+<div class="bg-white p-8 rounded-xl h-full border-t-4 border-primary-container shadow-sm transition-shadow">
 <h5 class="font-headline text-2xl mb-4 text-primary">Phase 03: Close</h5>
 <p class="font-body text-on-surface-variant text-sm">Urgency-based 'Last Chance for Shipping' sequence triggered by browsing behavior.</p>
 </div>
@@ -430,11 +435,17 @@
 <p class="font-body text-on-surface-variant max-w-xl mx-auto mb-10 text-lg leading-relaxed">
                     Every metric has a story. I’m happy to walk you through the data architectures and creative processes that made these numbers possible.
                 </p>
-<a class="inline-block bg-[#843549] text-on-primary px-10 py-5 rounded-[32px] font-headline text-xl italic hover:opacity-90 transition-colors" href="contact.html">
+<a class="inline-block bg-[#843549] text-on-primary px-10 py-5 rounded-[32px] font-headline text-xl italic transition-colors" href="contact.html">
                     Request Full Case Study
                 </a>
 </div>
 </section>
+
+<!-- Bottom Case Study Navigation -->
+<div class="pt-12 border-t border-outline-variant/40 flex flex-col sm:flex-row justify-between items-center gap-6">
+<a class="font-label text-sm uppercase tracking-widest text-on-surface-variant" href="work.html">← Back to Work</a>
+<a class="bg-primary text-on-primary px-8 py-3.5 rounded-full font-label text-sm uppercase tracking-widest" href="bapbo.html" aria-label="View next project: BAPBO">View Next Project ↗</a>
+</div>
 </main>
 <!-- Footer (Synchronized with About page) -->
 <footer class="w-full flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 bg-surface-container rounded-t-xl mt-12">
@@ -445,10 +456,10 @@
 <div class="flex flex-col items-center gap-4">
 <span class="font-headline text-xl text-primary">Content • CRM • Campaign Strategy</span>
 <div class="flex gap-8">
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">LinkedIn</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">LinkedIn</a>
 
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com">Email</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">Request Resume</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" href="mailto:aerinyun199@gmail.com">Email</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">Request Resume</a>
 </div>
 </div>
 </footer>

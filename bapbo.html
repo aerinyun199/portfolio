@@ -90,16 +90,21 @@
 .portfolio-mobile-links{position:absolute;top:100%;left:0;right:0;background:#fdf8f4;padding:12px 32px 24px;box-shadow:0 12px 16px #0000000a}
 .portfolio-mobile-links a{display:block;padding:12px 0;text-decoration:none;color:#843549}
 @media(max-width:767px){.portfolio-mobile-nav{display:block}nav>a:first-child{font-size:clamp(16px,4.5vw,24px);white-space:nowrap}nav{gap:12px}}
+</style><style id="portfolio-interactions">
+a,button,summary{transition:opacity 180ms ease!important}
+@media(hover:hover){a:hover,button:not(:disabled):hover,summary:hover{opacity:.75!important}}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #843549;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){a,button,summary{transition:none!important}}
 </style></head>
 <body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
 <!-- TopNavBar -->
 <nav class="fixed top-0 w-full flex justify-between items-center px-8 py-6 bg-[#fdf8f4]/80 backdrop-blur-xl z-50">
 <a class="text-2xl font-bold font-headline text-primary tracking-tight" href="index.html">Miyeong (Aerin) Yun</a>
 <div class="hidden md:flex gap-10 items-center">
-<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="index.html">About</a>
+<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 transition-colors duration-300" href="index.html">About</a>
 <a class="font-body text-sm uppercase tracking-widest text-primary border-b-2 border-primary/20 pb-1" href="work.html">Work</a>
 
-<a class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all" href="contact.html">Contact</a>
+<a class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest transition-all" href="contact.html">Contact</a>
 </div>
 
 <details class="portfolio-mobile-nav">
@@ -112,7 +117,7 @@
 <main class="pt-32 pb-24 px-6 md:px-12 max-w-[1440px] mx-auto">
 <!-- 1. Top Breadcrumb / Back Link -->
 <div class="mb-12">
-<a class="inline-flex items-center gap-2 font-label text-xs uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors" href="work.html">
+<a class="inline-flex items-center gap-2 font-label text-xs uppercase tracking-[0.2em] text-on-surface-variant transition-colors" href="work.html">
 <span>← Back to Work</span>
 </a>
 </div>
@@ -155,10 +160,10 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
 <div class="rounded-3xl overflow-hidden border border-outline-variant/30 bg-surface-container-low">
-<img alt="BAPBO Korean Dishes character poster" class="w-full h-auto block" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8N8a9uOW8buF077TLnni-e542-kcfOGU7VgzpXypK2AY7ne1056p508CsM8s0WF-jOybeiMS4b8Ylof_0cDOD9-fhh5Upyf2zB7y9nIGg6un6i2N2b_FTFaOlCdhc5d4ppFqjxsl4UiM9Lz1XReBNp1t9a7i4FaVIQ6QO-ToDMQQYMqFbkS_2zjQ3TKiijj8l0E0S4N7JZGgVo_nQMJswDpuINbRh8ZZLODof_5y25DfTk6xhWsKVmg">
+<img alt="BAPBO Korean Dishes character poster" class="w-full h-auto block" src="assets/bapbo-korean-dishes.png">
 </div>
 <div class="rounded-3xl overflow-hidden border border-outline-variant/30 bg-surface-container-low">
-<img alt="BAPBO character poster" class="w-full h-auto block" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEuTwUHOaP2_iYmP1-83H4vknSBCLTJGp5OMaHFaWFPCXFMuQEKgH5svXiZld3uHf0EFY_7KHoItbkX9PA_dv7GbTzQruELxC49GteXfXce0G7lk8d8hQKhN9lQKFgRDB2vBBcPdNGMCN9NcSj9lMvsSPD1rRTNsoll_cWXyx-2PE08otdjBmBmkzhdP6cA2LL2IGty6xOloI4m1lMaL90i-qHjJkBBpCTpf9E_LSRAQ1DjYH2eeZV_Q">
+<img alt="BAPBO character poster" class="w-full h-auto block" src="assets/bapbo-character.png">
 </div>
 </div>
 </div>
@@ -172,8 +177,8 @@
 <span class="font-label text-xs uppercase tracking-widest text-on-surface-variant/70">Click to enlarge</span>
 </div>
 <div class="space-y-8">
-<button class="menu-lightbox-trigger w-full bg-surface-container rounded-3xl border border-outline-variant/40 overflow-hidden cursor-zoom-in group transition-all hover:border-primary/40 focus:outline-none focus:ring-2 focus:ring-primary/40" data-caption="Menu Design — Spread 01" type="button"><img alt="Menu Design — Spread 01" class="w-full h-auto block rounded-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBry-wGezSvLQHUAa39ZNmEe5eBUTLfMJvjOY0DJYDcPywvpEfmJNz69Y0vLPU915ncjHJAGx7afyhxK-gVYD97f1kOgxWZPg31WKAljmNN56-C-jTmWZXGz6toTb_68LxvImXAaa8JjjekpMNaWNZJKsz3TAB76VkjvQVl1gpAErLpu9h01AkXH7LrDl4ZPRoKDtOHsimg8prlGnpQzbXxuXPtJuIubhCpVUqcUZK_iDenyBrgqTl9Wg"></button>
-<button class="menu-lightbox-trigger w-full bg-surface-container rounded-3xl border border-outline-variant/40 overflow-hidden cursor-zoom-in group transition-all hover:border-primary/40 focus:outline-none focus:ring-2 focus:ring-primary/40" data-caption="Menu Design — Spread 02" type="button"><img alt="Menu Design — Spread 02" class="w-full h-auto block rounded-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCfWZ4ufvhPwT7vAFpQY-j_hYA7rwmHdinoFgKlZY-ZRqT8f2QZ7At7JduLoxrPxOksyR5zbrokrbNWPwAhk52RpnS1PJOH2xLlCFx_9JCq40olKgjfg0-q8LT5Aj_rM8HCTKyKLYgC8V8Ea24ltROwIOQE_O1dLMx2BUifqgLE_rEz25V_AS_zjfLvwkb2OOw69CxdiaGvnFd3zovfKyMBIdjSM397lnOcpbUIxpFA_JMIoG38JIVog"></button>
+<button class="menu-lightbox-trigger w-full bg-surface-container rounded-3xl border border-outline-variant/40 overflow-hidden cursor-zoom-in group transition-all focus:outline-none focus:ring-2 focus:ring-primary/40" data-caption="Menu Design — Spread 01" type="button"><img alt="Menu Design — Spread 01" class="w-full h-auto block rounded-2xl" src="assets/bapbo-menu-01.png"></button>
+<button class="menu-lightbox-trigger w-full bg-surface-container rounded-3xl border border-outline-variant/40 overflow-hidden cursor-zoom-in group transition-all focus:outline-none focus:ring-2 focus:ring-primary/40" data-caption="Menu Design — Spread 02" type="button"><img alt="Menu Design — Spread 02" class="w-full h-auto block rounded-2xl" src="assets/bapbo-menu-02.png"></button>
 </div>
 </div>
 <!-- 03. Promotional Posters -->
@@ -183,9 +188,9 @@
 <h2 class="font-headline text-4xl md:text-5xl text-primary italic">In-Store &amp; Seasonal Campaigns</h2>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
-<div class="rounded-3xl overflow-hidden border border-outline-variant/30 bg-surface-container-low"><img alt="BAPBO Top 5 Menu promotional poster" class="w-full h-auto block object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8-ZjZudo-K2DlixMjqMdHKdZPa9lJ6M-NWN7zn88gZl_uhLuIlXlZAFyMZfdh8SB_NWQuzaIn5O2X6I-jEp0aK10EWKOjzVBippfU2d_Sz0bUWaP6vB3o1lUKawysZVOOc_gfBRbgFoncLdeZXHGpe5n0SpG2iMirEha4qyzrimpWtnpYRWfQPFNoE8YoFX6Ez9bznqExXmJjfUwFQZMUZus7KuXuzUNMx7DY3i-rXmsSSNGTqzyJOg"></div>
+<div class="rounded-3xl overflow-hidden border border-outline-variant/30 bg-surface-container-low"><img alt="BAPBO Top 5 Menu promotional poster" class="w-full h-auto block object-contain" src="assets/bapbo-top-5.png"></div>
 <div class="rounded-3xl overflow-hidden border border-outline-variant/30 bg-surface-container-low">
-<img alt="BAPBO Lunch Specials promotional poster" class="w-full h-auto block" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB8pq0_6Xgx0BjGQHdann0MoHgPRgIt3QEc_595rH3-HfdZ7Ls7PDF6okpwUN8Lf6iNHV8QO86pHmLVenXvCeudX_ATCKEmgTv00piFc-dlW0NSjiRC9qRjsj1q-qFP0nWMMnOWtyU5RYVhIKmtqdgHFgOsq5rZe3BRKLOvIx9m_D8vFrro1DpXbXWl0uxTdT2kHr68necuwugP-PzDSSKzW-958mHAYMnk7KrxkdlBPqnCQLGsXsXxQ">
+<img alt="BAPBO Lunch Specials promotional poster" class="w-full h-auto block" src="assets/bapbo-lunch-specials.png">
 </div>
 </div>
 </div>
@@ -195,13 +200,13 @@
 <span class="font-label text-xs uppercase tracking-[0.25em] text-secondary font-bold block mb-3">04 · In-Store Digital Display</span>
 <h2 class="font-headline text-4xl md:text-5xl text-primary italic">Point-of-Purchase Motion</h2>
 </div>
-<a href="https://vimeo.com/1097976229" target="_blank" rel="noopener noreferrer" class="group relative block w-full aspect-video rounded-3xl overflow-hidden hover:shadow-xl transition-all duration-300"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhisMR2S_u37LeOATmF9o2kdsXC7couXhII57O4c-V4mXZ42OFLe1LGuYYNu_-Jw1flE2Yg77aOicE0zijXyAq-KgnuJ-xo97NAV8UgwDjPmJtdjDQ71h55rLTjo1G3MEQjxGHSSMEbLwNypCZyXweIvkhVue8TJKhyhwxjcngqXheqwd4omzfDn_QOSvwOj8YTGi-Hl7hdA_6xpgSV18Tbq8LpsCT2zcsA2hJyVUjTlxJvEwY3ZnhbA" alt="Point-of-Purchase Motion" class="w-full h-full object-cover block"><div class="absolute inset-0 flex items-center justify-center"><div class="w-20 h-20 rounded-full bg-black/90 text-white flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105"><span class="material-symbols-outlined text-4xl ml-1" style="font-variation-settings: 'FILL' 1;">play_arrow</span></div></div></a>
+<a href="https://vimeo.com/1097976229" target="_blank" rel="noopener noreferrer" class="group relative block w-full aspect-video rounded-3xl overflow-hidden transition-all duration-300"><img src="assets/bapbo-motion-thumbnail.png" alt="Point-of-Purchase Motion" class="w-full h-full object-cover block"><div class="absolute inset-0 flex items-center justify-center"><div class="w-20 h-20 rounded-full bg-black/90 text-white flex items-center justify-center shadow-lg transition-transform duration-300"><span class="material-symbols-outlined text-4xl ml-1" style="font-variation-settings: 'FILL' 1;">play_arrow</span></div></div></a>
 </div>
 </section>
 <!-- 7. Bottom Case Study Navigation -->
 <div class="pt-12 border-t border-outline-variant/40 flex flex-col sm:flex-row justify-between items-center gap-6">
-<a class="font-label text-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="work.html">← Back to Work</a>
-<a class="bg-primary text-on-primary px-8 py-3.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all" href="casestudy-valentine.html">View Next Project ↗</a>
+<a class="font-label text-sm uppercase tracking-widest text-on-surface-variant transition-colors" href="work.html">← Back to Work</a>
+<a class="bg-primary text-on-primary px-8 py-3.5 rounded-full font-label text-sm uppercase tracking-widest transition-all" href="casestudy-valentine.html">View Next Project ↗</a>
 </div>
 </main>
 <!-- Footer -->
@@ -213,17 +218,17 @@
 <div class="flex flex-col items-center gap-4">
 <span class="font-headline text-xl text-primary">Content • CRM • Campaign Strategy</span>
 <div class="flex gap-8">
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">LinkedIn</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">LinkedIn</a>
 
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com">Email</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">Request Resume</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" href="mailto:aerinyun199@gmail.com">Email</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">Request Resume</a>
 </div>
 </div>
 </footer>
 <!-- Minimal Click-to-Enlarge Lightbox Modal -->
 <div aria-hidden="true" class="fixed inset-0 z-[100] items-center justify-center bg-on-surface/85 backdrop-blur-sm p-6 md:p-12 hidden" id="menu-lightbox" role="dialog">
-<button aria-label="Close enlarged view" class="absolute top-6 right-8 text-surface font-label text-xs uppercase tracking-[0.2em] hover:opacity-70 transition-opacity cursor-pointer" id="lightbox-close" type="button">Close ✕</button>
-<div class="w-full max-w-6xl aspect-video bg-surface-container rounded-3xl border border-outline-variant/40 flex items-center justify-center overflow-hidden shadow-2xl" id="lightbox-content"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBry-wGezSvLQHUAa39ZNmEe5eBUTLfMJvjOY0DJYDcPywvpEfmJNz69Y0vLPU915ncjHJAGx7afyhxK-gVYD97f1kOgxWZPg31WKAljmNN56-C-jTmWZXGz6toTb_68LxvImXAaa8JjjekpMNaWNZJKsz3TAB76VkjvQVl1gpAErLpu9h01AkXH7LrDl4ZPRoKDtOHsimg8prlGnpQzbXxuXPtJuIubhCpVUqcUZK_iDenyBrgqTl9Wg" alt="Menu Design — Spread 01" class="w-full h-full object-contain"></div>
+<button aria-label="Close enlarged view" class="absolute top-6 right-8 text-surface font-label text-xs uppercase tracking-[0.2em] transition-opacity cursor-pointer" id="lightbox-close" type="button">Close ✕</button>
+<div class="w-full max-w-6xl aspect-video bg-surface-container rounded-3xl border border-outline-variant/40 flex items-center justify-center overflow-hidden shadow-2xl" id="lightbox-content"><img src="assets/bapbo-menu-01.png" alt="Menu Design — Spread 01" class="w-full h-full object-contain"></div>
 </div>
 <script>
         (function () {

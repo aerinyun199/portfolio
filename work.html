@@ -102,15 +102,20 @@
 .portfolio-mobile-links{position:absolute;top:100%;left:0;right:0;background:#fdf8f4;padding:12px 32px 24px;box-shadow:0 12px 16px #0000000a}
 .portfolio-mobile-links a{display:block;padding:12px 0;text-decoration:none;color:#843549}
 @media(max-width:767px){.portfolio-mobile-nav{display:block}nav>a:first-child{font-size:clamp(16px,4.5vw,24px);white-space:nowrap}nav{gap:12px}}
+</style><style id="portfolio-interactions">
+a,button,summary{transition:opacity 180ms ease!important}
+@media(hover:hover){a:hover,button:not(:disabled):hover,summary:hover{opacity:.75!important}}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #843549;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){a,button,summary{transition:none!important}}
 </style></head>
 <body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
 <!-- TopNavBar (Synchronized with SCREEN_62) -->
 <nav class="fixed top-0 w-full flex justify-between items-center px-8 py-6 bg-[#fdf8f4]/60 backdrop-blur-xl z-50">
 <a class="text-2xl font-bold font-headline text-primary tracking-tight" href="index.html">Miyeong (Aerin) Yun</a>
-<div class="hidden md:flex gap-10 items-center"><a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="index.html">About</a>
+<div class="hidden md:flex gap-10 items-center"><a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 transition-colors duration-300" href="index.html">About</a>
 <a class="font-body text-sm uppercase tracking-widest text-primary border-b-2 border-primary/20 pb-1" href="work.html">Work</a>
 
-<a class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all" href="contact.html">Contact</a></div>
+<a class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest transition-all" href="contact.html">Contact</a></div>
 
 <details class="portfolio-mobile-nav">
 <summary aria-label="Toggle navigation">Menu</summary>
@@ -143,8 +148,8 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
 <div class="lg:col-span-8 group">
 <div class="relative overflow-hidden rounded-xl aspect-[16/9] bg-surface-container mb-8">
-<img alt="Valentine Campaign" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Luxurious velvet red background with soft cinematic lighting, featuring elegant gift boxes and silk ribbons in a high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp8y_WhKLYqDsLKiYmPxTojqEwXcmzRLZc1HzxlFHHDc0eghBqpNmN0umq0JPS7J2MU5LClBkfWIPeWw2c6sLw_9K91BqobR1AcJhGi6nd9vxsYmae9Gv_eIVLC6vlsV8EHkWbz_JfT7xlV709I1yROP0XZLmX4NO1sDNEek-6MZjX8OCr3cUBe2IxNGj-syjwRkzL41s7flVKgjdK00y5XwNjk-kygKiYMaf-SD3rdLH4fPxDQKpOh6l1Z4ub_D-nGzGiuW-7zYPZ">
-<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<img alt="Valentine Campaign" class="w-full h-full object-cover transition-transform duration-700" data-alt="Luxurious velvet red background with soft cinematic lighting, featuring elegant gift boxes and silk ribbons in a high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp8y_WhKLYqDsLKiYmPxTojqEwXcmzRLZc1HzxlFHHDc0eghBqpNmN0umq0JPS7J2MU5LClBkfWIPeWw2c6sLw_9K91BqobR1AcJhGi6nd9vxsYmae9Gv_eIVLC6vlsV8EHkWbz_JfT7xlV709I1yROP0XZLmX4NO1sDNEek-6MZjX8OCr3cUBe2IxNGj-syjwRkzL41s7flVKgjdK00y5XwNjk-kygKiYMaf-SD3rdLH4fPxDQKpOh6l1Z4ub_D-nGzGiuW-7zYPZ">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 transition-opacity duration-500"></div>
 </div>
 <div class="flex flex-wrap gap-3 mb-6">
 <span class="px-4 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-label uppercase tracking-wider">Campaign</span>
@@ -168,7 +173,7 @@
 <p class="font-label text-xs uppercase text-on-surface-variant mb-2">Primary Role</p>
 <p class="font-body text-primary font-headline text-3xl">Content · CRM · Paid Support</p>
 </div>
-</div><a class="w-full mt-6 py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300" style="display:block;text-align:center" href="casestudy-valentine.html">View Case Study</a>
+</div><a class="w-full mt-6 py-3 border border-primary text-primary font-headline italic rounded-full transition-colors duration-300" style="display:block;text-align:center" href="casestudy-valentine.html">View Case Study</a>
 </div>
 <div class="lg:col-span-4">
 <div class="bg-primary text-on-primary p-10 rounded-xl h-full flex flex-col justify-center">
@@ -191,7 +196,7 @@
 <!-- Card 1 -->
 <div class="group">
 <div class="aspect-video overflow-hidden rounded-xl bg-surface-container mb-6">
-<img alt="Koreanshop Content" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Top down view of colorful Korean gourmet food products arranged neatly on a warm cream surface with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXgQWpBSH9NTMeY4gsfn9-8VCQAHVQEJvaw1wpGyImS5AQKPDMEeq1yzbgq1N9UhbcwhcRip4wnG5oqkBMRe4IlYxYbNoWCArjaO6wd7xTnqrWG_VB6BpwkdM7g1XLNbj71B_QSpcNQXiGjpbEGpw_iP98I9yAaqj9bvOCmzgc45-UNTO6Aab1NV1Yk2_h6EhFHOcIdXA_Nd0h9K5KXzDxhMA4DtjlPf7b4XEwCKil_VMJifME8zNHtKtKJixoALL8ZZ0qKvwxeyvu">
+<img alt="Koreanshop Content" class="w-full h-full object-cover transition-transform duration-500" data-alt="Top down view of colorful Korean gourmet food products arranged neatly on a warm cream surface with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXgQWpBSH9NTMeY4gsfn9-8VCQAHVQEJvaw1wpGyImS5AQKPDMEeq1yzbgq1N9UhbcwhcRip4wnG5oqkBMRe4IlYxYbNoWCArjaO6wd7xTnqrWG_VB6BpwkdM7g1XLNbj71B_QSpcNQXiGjpbEGpw_iP98I9yAaqj9bvOCmzgc45-UNTO6Aab1NV1Yk2_h6EhFHOcIdXA_Nd0h9K5KXzDxhMA4DtjlPf7b4XEwCKil_VMJifME8zNHtKtKJixoALL8ZZ0qKvwxeyvu">
 </div>
 <div class="flex gap-2 mb-4">
 <span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">CRM</span>
@@ -209,7 +214,7 @@
 <!-- Card 2 -->
 <div class="group">
 <div class="aspect-video overflow-hidden rounded-xl bg-surface-container mb-6">
-<img alt="BAPBO Rebranding" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Minimalist brand identity design mockup showing logo on business cards and stationary with a sophisticated pink and deep red color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAagJlEAUC8jIx8qOZNX4ij0Dlb2C-SVftppflwMApX4HC-zyD7LMS1iRjpVC6x9iZYPjroILbBAKzKzehQjlIRbKBBT7i9G8h_AhBle17d3bBeajh1NbsnxMFiRisf6IYUXQsZEMn6Mylm83LbJQaqHU7LwyPbpFaqoYFeeMelFtmaviiQlIrfAW9LpfPD5QvlGJqCJ336s4a9DLngijixvmtr8cLPgDybcgKqEgUnfkNyTYY-9A75xJJezqAUI7FsxsUhuc_JyCCb">
+<img alt="BAPBO Rebranding" class="w-full h-full object-cover transition-transform duration-500" data-alt="Minimalist brand identity design mockup showing logo on business cards and stationary with a sophisticated pink and deep red color palette" src="assets/bapbo-korean-dishes.png">
 </div>
 <div class="flex gap-2 mb-4">
 <span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Rebranding</span>
@@ -221,13 +226,13 @@
 <div class="flex justify-between items-center">
 <div class="text-xs font-label text-on-surface-variant">Role: <span class="font-bold">Branding &amp; Visual Design</span></div>
 </div>
-<a class="inline-block text-center w-full py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300" href="bapbo.html"><span style="color: rgb(132, 53, 73); background-color: rgb(253, 248, 244);">View Case Study</span></a>
+<a class="inline-block text-center w-full py-3 border border-primary text-primary font-headline italic rounded-full transition-colors duration-300" href="bapbo.html"><span style="color: rgb(132, 53, 73); background-color: rgb(253, 248, 244);">View Case Study</span></a>
 </div></div>
 </div>
 <!-- Card 3 -->
 <div class="group">
 <div class="aspect-video overflow-hidden rounded-xl bg-surface-container mb-6">
-<img alt="Twelve Food Truck" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Stylized night photo of a modern food truck with neon lights reflecting on wet pavement in a trendy urban setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCO3_kNo_rLWrP-xwDWD_SrIPAEsVkbVwrQXKmb6IYUrVyIKay3dOp3QZqjUvi1sPFqEI-JF6ygdzD0Up6ze8F3xAjE_8CtX8VzY9_7gh0rsIg8xB3U0pK8YssbI158mrc_-STmIqmcmGYXku3Zl02L3EX31-hVaHc54QKQzKzno35UHOO7eS9So2rSx_GeYJfFOxfMwtS6cnWxipHFfQ3fs2M3bHN9yMmvXAW1SsdiH2z2XTUm0F6Zs9Esuhyrzj0s4gAVpoljRzX">
+<img alt="Twelve Food Truck" class="w-full h-full object-cover transition-transform duration-500" data-alt="Stylized night photo of a modern food truck with neon lights reflecting on wet pavement in a trendy urban setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCO3_kNo_rLWrP-xwDWD_SrIPAEsVkbVwrQXKmb6IYUrVyIKay3dOp3QZqjUvi1sPFqEI-JF6ygdzD0Up6ze8F3xAjE_8CtX8VzY9_7gh0rsIg8xB3U0pK8YssbI158mrc_-STmIqmcmGYXku3Zl02L3EX31-hVaHc54QKQzKzno35UHOO7eS9So2rSx_GeYJfFOxfMwtS6cnWxipHFfQ3fs2M3bHN9yMmvXAW1SsdiH2z2XTUm0F6Zs9Esuhyrzj0s4gAVpoljRzX">
 </div>
 <div class="flex gap-2 mb-4">
 <span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Launch</span>
@@ -248,7 +253,7 @@
 <div class="absolute inset-0 bg-primary/5 flex items-center justify-center">
 <span class="material-symbols-outlined text-primary/20 text-8xl" style="font-variation-settings: &quot;FILL&quot; 1;">live_tv</span>
 </div>
-<img alt="Broadcast Content" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80" data-alt="Cinematic studio environment with professional monitor screens displaying text and editing timelines in a dark, atmospheric setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBlk68MPaFrRlqZi6-vIH_NgTeE0FW_hFr6UACPCiWC0r8yuEVBhOeGCIHbYV1lkSFIRWYvj4ldAwp6otPE58fHEoX3GRzHl3mi92ok05BHx6p3l8LabjG8FVthqjALMLDtBfyUewY8Y7Ggp_ytnDHUysvJtN13TlMidgXFuuTRYhn9qzJI87w0lBOyaH2mdIOjBghA_AmeqqL9_urrd7zhs5CsuVrSmsMntdAyo2oeYPf5dlMMdaOmllwgqQ_hl9Bo-NPHQEhNDJH">
+<img alt="Broadcast Content" class="w-full h-full object-cover transition-transform duration-500 opacity-80" data-alt="Cinematic studio environment with professional monitor screens displaying text and editing timelines in a dark, atmospheric setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBlk68MPaFrRlqZi6-vIH_NgTeE0FW_hFr6UACPCiWC0r8yuEVBhOeGCIHbYV1lkSFIRWYvj4ldAwp6otPE58fHEoX3GRzHl3mi92ok05BHx6p3l8LabjG8FVthqjALMLDtBfyUewY8Y7Ggp_ytnDHUysvJtN13TlMidgXFuuTRYhn9qzJI87w0lBOyaH2mdIOjBghA_AmeqqL9_urrd7zhs5CsuVrSmsMntdAyo2oeYPf5dlMMdaOmllwgqQ_hl9Bo-NPHQEhNDJH">
 </div>
 <div class="flex gap-2 mb-4">
 <span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Content</span>
@@ -273,7 +278,7 @@
 <p class="font-body text-on-surface-variant max-w-xl mx-auto mb-10 text-lg leading-relaxed">
                     Every metric has a story. I’m happy to walk you through the data architectures and creative processes that made these numbers possible.
                 </p>
-<a class="inline-block bg-[#843549] text-on-primary px-10 py-5 rounded-[32px] font-headline text-xl italic hover:opacity-90 transition-colors scale-98-on-click" href="contact.html">
+<a class="inline-block bg-[#843549] text-on-primary px-10 py-5 rounded-[32px] font-headline text-xl italic transition-colors scale-98-on-click" href="contact.html">
                     Request Full Case Studies
                 </a>
 </div>
@@ -288,10 +293,10 @@
 <div class="flex flex-col items-center gap-4">
 <span class="font-headline text-xl text-primary">Content • CRM • Campaign Strategy</span>
 <div class="flex gap-8">
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">LinkedIn</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">LinkedIn</a>
 
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com">Email</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">Request Resume</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" href="mailto:aerinyun199@gmail.com">Email</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">Request Resume</a>
 </div>
 </div>
 </footer>

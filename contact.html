@@ -91,15 +91,20 @@
 .portfolio-mobile-links{position:absolute;top:100%;left:0;right:0;background:#fdf8f4;padding:12px 32px 24px;box-shadow:0 12px 16px #0000000a}
 .portfolio-mobile-links a{display:block;padding:12px 0;text-decoration:none;color:#843549}
 @media(max-width:767px){.portfolio-mobile-nav{display:block}nav>a:first-child{font-size:clamp(16px,4.5vw,24px);white-space:nowrap}nav{gap:12px}}
+</style><style id="portfolio-interactions">
+a,button,summary{transition:opacity 180ms ease!important}
+@media(hover:hover){a:hover,button:not(:disabled):hover,summary:hover{opacity:.75!important}}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #843549;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){a,button,summary{transition:none!important}}
 </style></head>
 <body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed overflow-x-hidden">
 <!-- TopAppBar (Synced from About Screen) -->
 <nav class="fixed top-0 w-full flex justify-between items-center px-8 py-6 bg-[#fdf8f4]/60 backdrop-blur-xl z-50">
 <a class="text-2xl font-bold font-headline text-primary tracking-tight" href="index.html">Miyeong (Aerin) Yun</a>
-<div class="hidden md:flex gap-10 items-center"><a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="index.html">About</a>
-<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="work.html">Work</a>
+<div class="hidden md:flex gap-10 items-center"><a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 transition-colors duration-300" href="index.html">About</a>
+<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 transition-colors duration-300" href="work.html">Work</a>
 
-<a class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all" href="contact.html">Contact</a></div>
+<a class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest transition-all" href="contact.html">Contact</a></div>
 
 <details class="portfolio-mobile-nav">
 <summary aria-label="Toggle navigation">Menu</summary>
@@ -125,8 +130,8 @@
 </div>
 <!-- Image Accent aligned to right column -->
 <div class="md:col-span-4 mt-8 md:mt-0">
-<div class="w-full aspect-[4/5] rounded-xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-700">
-<img alt="Editorial portrait" class="w-full h-full object-cover" data-alt="Soft focused editorial style portrait of a creative professional in a warmly lit archival studio with vintage books and warm textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8Pzoq2LBDP8dSvDRuXBM1m1Ubn8KfgOKuACFbL-ORpN3S29L3U0ea5R-4_Q_glSQ_uhUJZUQt8YKPUgXFvayIifQRw3zGB_jIOU6rTVG5_kARt5hrZN-tGcVAKoKsuLF7nDYSCAPfn613XWyHG_0kJBffCiz17SDTZW6PiszxbMyZXYIBDguZYVQyh5rZkhvkayBhGEUYveol1YhU1WjDkvXzaKIuXT1KqK2tWV9TXRFncVri7r8_UfsE2eJFUOrIjQ4WQAlHCuAh">
+<div class="w-full aspect-[4/5] rounded-xl overflow-hidden shadow-2xl rotate-2 transition-transform duration-700">
+<img src="assets/aerin-portrait.jpg" alt="Miyeong (Aerin) Yun standing among sunflowers" class="w-full h-full object-cover" style="object-position:center 65%">
 </div>
 </div>
 </section>
@@ -137,15 +142,15 @@
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-16">
 <!-- Email Card -->
 <div class="group bg-surface-container-low p-10 rounded-xl transition-all duration-500 relative overflow-hidden">
-<div class="absolute -top-4 -right-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<div class="absolute -top-4 -right-4 opacity-5 transition-opacity">
 <span class="material-symbols-outlined text-8xl text-primary">mail</span>
 </div>
 <span class="block font-label text-xs uppercase tracking-widest text-primary-container mb-4">EMAIL</span>
-<a class="font-headline text-2xl text-primary block break-words hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com">aerinyun199@gmail.com</a>
+<a class="font-headline text-2xl text-primary block break-words transition-opacity" href="mailto:aerinyun199@gmail.com">aerinyun199@gmail.com</a>
 </div>
 <!-- Location Card -->
 <div class="group bg-surface-container-low p-10 rounded-xl transition-all duration-500 relative overflow-hidden">
-<div class="absolute -top-4 -right-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<div class="absolute -top-4 -right-4 opacity-5 transition-opacity">
 <span class="material-symbols-outlined text-8xl text-primary">location_on</span>
 </div>
 <span class="block font-label text-xs uppercase tracking-widest text-primary-container mb-4">LOCATION</span>
@@ -153,19 +158,19 @@
 </div>
 <!-- LinkedIn Card -->
 <div class="group bg-surface-container-low p-10 rounded-xl transition-all duration-500 relative overflow-hidden">
-<div class="absolute -top-4 -right-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<div class="absolute -top-4 -right-4 opacity-5 transition-opacity">
 <span class="material-symbols-outlined text-8xl text-primary">share</span>
 </div>
 <span class="block font-label text-xs uppercase tracking-widest text-primary-container mb-4">LINKEDIN</span>
-<a class="font-headline text-2xl text-primary block hover:opacity-70 transition-opacity underline decoration-secondary-fixed decoration-4 underline-offset-4" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">Miyeong Yun</a>
+<a class="font-headline text-2xl text-primary block transition-opacity underline decoration-secondary-fixed decoration-4 underline-offset-4" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">Miyeong Yun</a>
 </div>
 <!-- Resume Card -->
 <div class="group bg-surface-container-low p-10 rounded-xl transition-all duration-500 relative overflow-hidden">
-<div class="absolute -top-4 -right-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<div class="absolute -top-4 -right-4 opacity-5 transition-opacity">
 <span class="material-symbols-outlined text-8xl text-primary">description</span>
 </div>
 <span class="block font-label text-xs uppercase tracking-widest text-primary-container mb-4">RESUME</span>
-<a class="flex items-center gap-2 font-headline text-2xl text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">
+<a class="flex items-center gap-2 font-headline text-2xl text-primary transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">
                             Request CV by email
                             <span class="material-symbols-outlined text-xl">arrow_outward</span>
 </a>
@@ -198,10 +203,10 @@
 <div class="flex flex-col items-center gap-4">
 <span class="font-headline text-xl text-primary">Content • CRM • Campaign Strategy</span>
 <div class="flex gap-8">
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">LinkedIn</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/miyeong-yun-69a759377/">LinkedIn</a>
 
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com">Email</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">Request Resume</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" href="mailto:aerinyun199@gmail.com">Email</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary transition-opacity" href="mailto:aerinyun199@gmail.com?subject=Resume%20request">Request Resume</a>
 </div>
 </div>
 </footer>
