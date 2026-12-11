@@ -113,6 +113,19 @@ main a.rounded-full{display:inline-block;text-align:center}
 @media(min-width:768px){main h1{font-size:72px!important}}
 @media(min-width:1024px){main h1{font-size:96px!important}}
 @media(max-width:767px){main .p-16{padding:28px!important}main .p-12{padding:30px!important}main .p-10{padding:28px!important}main .rounded-xl,main .rounded-3xl{border-radius:24px}footer{padding-left:24px!important;padding-right:24px!important}footer .gap-8{gap:20px}}
+</style><style id="portfolio-mobile-glass-menu">
+nav{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}nav::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(253,248,244,.72);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);pointer-events:none}
+.portfolio-mobile-nav summary{width:44px;height:44px;padding:10px;display:flex;align-items:center;justify-content:center;position:relative;color:#843549;border-radius:50%}
+.portfolio-hamburger{display:flex;flex-direction:column;justify-content:center;gap:5px;width:24px;height:24px}
+.portfolio-hamburger span{display:block;width:24px;height:1.5px;border-radius:2px;background:currentColor;transition:transform 180ms ease,opacity 180ms ease}
+.portfolio-mobile-nav[open] .portfolio-hamburger span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.portfolio-mobile-nav[open] .portfolio-hamburger span:nth-child(2){opacity:0}
+.portfolio-mobile-nav[open] .portfolio-hamburger span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.portfolio-mobile-links{background:rgba(253,248,244,.72)!important;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);border-bottom:1px solid rgba(132,53,73,.1);box-shadow:0 12px 24px rgba(70,35,45,.06);padding:12px 32px 24px}
+.portfolio-mobile-nav[open] .portfolio-mobile-links{animation:portfolio-menu-reveal 180ms ease-out}
+.portfolio-mobile-links a{padding:16px 0;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+@keyframes portfolio-menu-reveal{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.portfolio-hamburger span,.portfolio-mobile-nav[open] .portfolio-mobile-links{transition:none;animation:none}}
 </style></head>
 <body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
 <!-- TopNavBar -->
@@ -126,19 +139,14 @@ main a.rounded-full{display:inline-block;text-align:center}
 </div>
 
 <details class="portfolio-mobile-nav">
-<summary aria-label="Toggle navigation">Menu</summary>
+<summary aria-label="Toggle navigation menu"><span class="portfolio-hamburger" aria-hidden="true"><span></span><span></span><span></span></span></summary>
 <div class="portfolio-mobile-links">
 <a href="index.html">About</a><a href="work.html">Work</a><a href="contact.html">Contact</a>
 </div>
 </details>
 </nav>
 <main class="pt-32 pb-24 px-6 md:px-12 max-w-[1440px] mx-auto">
-<!-- 1. Top Breadcrumb / Back Link -->
-<div class="mb-12">
-<a class="inline-flex items-center gap-2 font-label text-xs uppercase tracking-[0.2em] text-on-surface-variant transition-colors" href="work.html">
-<span>← Back to Work</span>
-</a>
-</div>
+
 <!-- 2. Hero Section -->
 <header class="mb-24">
 <span class="font-label text-primary uppercase tracking-[0.25em] text-xs font-semibold mb-4 block">BRANDING · VISUAL DESIGN · DIGITAL MARKETING</span>
