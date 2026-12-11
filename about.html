@@ -1,11 +1,9 @@
-<!DOCTYPE html>
-
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
 <title>About | Miyeong (Aerin) Yun - Content &amp; Growth Specialist</title>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script id="tailwind-config">
       tailwind.config = {
@@ -91,68 +89,36 @@
 </head>
 <body class="bg-background text-on-background font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
 <!-- TopAppBar -->
-<nav class="fixed top-0 w-full bg-[#fdf8f4]/60 backdrop-blur-xl z-50">
-  <div class="flex justify-between items-center px-8 py-6">
-    <a href="index.html" class="text-2xl font-bold font-headline text-primary tracking-tight">
-      Miyeong (Aerin) Yun
-    </a>
-
-    <!-- Desktop Menu: 기존 위치/디자인 유지 -->
-    <div class="hidden md:flex gap-10 items-center">
-      <a class="font-body text-sm uppercase tracking-widest text-primary border-b-2 border-primary/20 pb-1" href="index.html">About</a>
-      <a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="insights.html">insights</a>
-      <a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="work.html">Work</a>
-      <a href="contact.html"
-         class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all">
-        Contact
-      </a>
-    </div>
-
-    <!-- Mobile Toggle -->
-    <button
-      class="md:hidden text-primary p-2"
-      onclick="toggleMenu()"
-      aria-label="Toggle menu"
-      aria-controls="mobile-menu"
-      aria-expanded="false">
-      <span class="material-symbols-outlined">menu</span>
-    </button>
-  </div>
-
-  <!-- Mobile Menu -->
-  <div id="mobile-menu" class="hidden md:hidden px-8 pb-6">
-    <div class="flex flex-col gap-4 pt-2 bg-[#fdf8f4]/95 backdrop-blur-xl">
-      <a class="font-body text-sm uppercase tracking-widest text-primary border-b border-primary/10 pb-3" href="index.html">About</a>
-      <a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300 border-b border-primary/10 pb-3" href="insights.html">insights</a>
-      <a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300 border-b border-primary/10 pb-3" href="work.html">Work</a>
-      <a href="contact.html"
-         class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all text-center mt-2">
-        Contact
-      </a>
-    </div>
-  </div>
+<nav class="fixed top-0 w-full flex justify-between items-center px-8 py-6 bg-[#fdf8f4]/60 backdrop-blur-xl z-50">
+<div class="text-2xl font-bold font-headline text-primary tracking-tight">Miyeong (Aerin) Yun</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="font-body text-sm uppercase tracking-widest text-primary border-b-2 border-primary/20 pb-1" href="#">About</a>
+<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="#">Work</a>
+<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="#">Insights</a>
+<button class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all">Contact</button>
+</div>
 </nav>
-<main class="pt-28 pb-16 px-6 md:px-8 max-w-[1920px] mx-auto min-h-screen">
+<main class="pt-32 pb-24 px-8 max-w-[1920px] mx-auto min-h-screen">
 <!-- Hero Section -->
-<header class="mb-10 md:mb-20 grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+<header class="mb-20 grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
 <div class="md:col-span-8">
-<span class="font-label text-primary uppercase tracking-[0.3em] text-sm mb-4 block italic" style="">about</span>
-<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-primary leading-[1.1] tracking-tight max-w-5xl" style="">
-                    I turn content into <span class="italic underline decoration-secondary-fixed" style="">revenue.</span>
+<span class="font-label text-primary uppercase tracking-[0.3em] text-sm mb-4 block italic">about</span>
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-primary leading-[1.1] tracking-tight max-w-5xl">
+                    I turn content into <span class="italic underline decoration-secondary-fixed">revenue.</span>
 </h1>
-<p class="font-label text-on-surface-variant uppercase tracking-widest text-xs mt-4 flex flex-col items-start gap-1 md:flex-row md:flex-wrap md:gap-x-4 md:gap-y-2" style="">
-<span class="" style="">Content &amp; Growth Marketer</span>
-<span class="hidden md:inline opacity-30" style="">•</span>
-<span class="" style="">Toronto-based</span>
-<span class="hidden md:inline opacity-30" style="">•</span>
-<span class="" style="">Conversion-focused</span>
-<span class="hidden md:inline opacity-30" style="">•</span>
-<span class="" style="">Cross-functional</span>
+<p class="font-label text-on-surface-variant uppercase tracking-widest text-xs mt-6 flex flex-wrap gap-x-4 gap-y-2">
+<span>Content &amp; Growth Marketer</span>
+<span class="opacity-30">•</span>
+<span>Toronto-based</span>
+<span class="opacity-30">•</span>
+<span>Conversion-focused</span>
+<span class="opacity-30">•</span>
+<span>Cross-functional</span>
 </p>
 </div>
 <div class="md:col-span-4 md:text-right">
-<p class="font-headline text-2xl text-on-surface mb-2" style=""><br/></p>
-<p class="font-label text-on-surface-variant uppercase tracking-widest text-[10px]" style=""><br/></p>
+<p class="font-headline text-2xl text-on-surface mb-2"><br></p>
+<p class="font-label text-on-surface-variant uppercase tracking-widest text-[10px]"><br></p>
 </div>
 </header>
 <!-- Main Narrative Grid -->
@@ -160,35 +126,35 @@
 <!-- Left Sidebar: What I Bring (Strengths) -->
 <aside class="md:col-span-3 flex flex-col gap-8">
 <div class="bg-surface-container-low p-10 rounded-xl">
-<h2 class="font-headline text-3xl text-primary mb-8 leading-tight break-words" style="">What I Bring</h2>
+<h2 class="font-headline text-3xl text-primary mb-8 leading-tight break-words">What I Bring</h2>
 <div class="space-y-8">
 <div>
 <div class="flex gap-2 mb-2 items-start">
-<span class="material-symbols-outlined text-primary mt-0.5" style="">bolt</span>
-<h3 class="font-label font-bold uppercase tracking-wider text-sm leading-tight break-words" style="">Fast Execution</h3>
+<span class="material-symbols-outlined text-primary mt-0.5">bolt</span>
+<h3 class="font-label font-bold uppercase tracking-wider text-sm leading-tight break-words">Fast Execution</h3>
 </div>
-<p class="text-on-surface-variant text-sm leading-relaxed" style="">Rapid iteration cycles and quick turnaround from strategy to live campaign.</p>
-</div>
-<div>
-<div class="flex gap-2 mb-2 items-start">
-<span class="material-symbols-outlined text-primary mt-0.5" style="">face</span>
-<h3 class="font-label font-bold uppercase tracking-wider text-sm leading-tight break-words" style="">Strong Customer Understanding</h3>
-</div>
-<p class="text-on-surface-variant text-sm leading-relaxed" style="">Empathy-driven messaging that resonates with core user needs and triggers action.</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Rapid iteration cycles and quick turnaround from strategy to live campaign.</p>
 </div>
 <div>
 <div class="flex gap-2 mb-2 items-start">
-<span class="material-symbols-outlined text-primary mt-0.5" style="">account_tree</span>
-<h3 class="font-label font-bold uppercase tracking-wider text-sm leading-tight break-words" style="">Structured Thinking</h3>
+<span class="material-symbols-outlined text-primary mt-0.5">face</span>
+<h3 class="font-label font-bold uppercase tracking-wider text-sm leading-tight break-words">Strong Customer Understanding</h3>
 </div>
-<p class="text-on-surface-variant text-sm leading-relaxed" style="">Organizing complex content into logical, conversion-optimized hierarchies.</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Empathy-driven messaging that resonates with core user needs and triggers action.</p>
 </div>
 <div>
 <div class="flex gap-2 mb-2 items-start">
-<span class="material-symbols-outlined text-primary mt-0.5" style="">auto_awesome</span>
-<h3 class="font-label font-bold uppercase tracking-wider text-sm leading-tight break-words" style="">AI-Driven Workflow</h3>
+<span class="material-symbols-outlined text-primary mt-0.5">account_tree</span>
+<h3 class="font-label font-bold uppercase tracking-wider text-sm leading-tight break-words">Structured Thinking</h3>
 </div>
-<p class="text-on-surface-variant text-sm leading-relaxed" style="">Leveraging AI to scale output without sacrificing the "human" editorial touch.</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Organizing complex content into logical, conversion-optimized hierarchies.</p>
+</div>
+<div>
+<div class="flex gap-2 mb-2 items-start">
+<span class="material-symbols-outlined text-primary mt-0.5">auto_awesome</span>
+<h3 class="font-label font-bold uppercase tracking-wider text-sm leading-tight break-words">AI-Driven Workflow</h3>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">Leveraging AI to scale output without sacrificing the "human" editorial touch.</p>
 </div>
 </div>
 </div>
@@ -196,48 +162,46 @@
 <!-- Center Content: The Narrative -->
 <section class="md:col-span-5 flex flex-col gap-12">
 <div class="space-y-8">
-<h3 class="font-headline text-4xl text-on-surface leading-tight italic" style="">
+<h3 class="font-headline text-4xl text-on-surface leading-tight italic">
                         "I don’t just create content — I turn it into customer action."
                     </h3>
 <div class="space-y-6 text-on-surface-variant leading-relaxed text-lg">
-<p class="text-on-surface font-semibold" style="">
+<p class="text-on-surface font-semibold">
                             I specialize in building content systems that move the needle. Whether it's driving clicks, scaling engagement, or refining conversion funnels, I treat every asset as a measurable part of a growth machine.
                         </p>
 <div class="space-y-6">
-<p class="" style="">
+<p>
                                 My journey began with **10 years in Broadcast Subtitle Design**. In the world of high-stakes television, every word and frame is a battle for attention. I learned to design the flow of information with surgical precision—understanding exactly how to capture the viewer's eye and hold it.
                             </p>
-<p class="" style="">
+<p>
                                 I transitioned that "attention-first" mindset into **Customer Service and Sales**, where I learned the nuances of persuasion. Here, I discovered that content isn't successful unless it results in a tangible action. I moved from capturing attention to driving decision-making.
                             </p>
-<p class="" style="">
-                                Today, I bridge these worlds in **K-beauty marketing in Canada**. By viewing marketing as a connected system—from the first Instagram impression to the final CRM retention flow—I translate brand vision into local commercial success.
-                            </p>
+<p>Today, I specialize in digital content and creative strategy for DTC brands in the health and wellness industry. I combine consumer insights, AI-powered creative production, and performance analytics to develop social media content, paid advertising creatives, and email campaigns that drive engagement and support business growth.</p>
 </div>
-<p class="font-headline text-2xl text-on-surface italic pt-4" style="">
+<p class="font-headline text-2xl text-on-surface italic pt-4">
                             "I don’t just create content — I design it to drive results."
                         </p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4 pt-4">
-<a href="work.html">Explore Case Studies</a>
-<a class="w-full py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 text-center" href="contact.html" style=""> Let’s Talk</a>
+<a class="w-full py-3 bg-primary text-on-primary font-headline italic rounded-full hover:opacity-90 transition-all text-center block" href="#">Explore Case Studies</a>
+<a class="w-full py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 text-center" href="#"> Let’s Talk</a>
 </div>
 </div>
 <!-- How I Work Section -->
 <div class="pt-12 border-t border-surface-variant space-y-8">
-<h4 class="font-label uppercase tracking-[0.2em] text-sm text-primary font-bold" style="">How I Work</h4>
+<h4 class="font-label uppercase tracking-[0.2em] text-sm text-primary font-bold">How I Work</h4>
 <div class="grid grid-cols-1 gap-10">
 <div>
-<span class="font-headline text-2xl text-on-surface block mb-3 underline decoration-secondary-fixed decoration-4 underline-offset-4 italic" style="">Evolution over Stagnation</span>
-<p class="text-on-surface-variant text-sm leading-relaxed" style="">I believe the best strategies are fluid. I constantly monitor performance and pivot content styles based on what the current audience data is telling us.</p>
+<span class="font-headline text-2xl text-on-surface block mb-3 underline decoration-secondary-fixed decoration-4 underline-offset-4 italic">Evolution over Stagnation</span>
+<p class="text-on-surface-variant text-sm leading-relaxed">I believe the best strategies are fluid. I constantly monitor performance and pivot content styles based on what the current audience data is telling us.</p>
 </div>
 <div>
-<span class="font-headline text-2xl text-on-surface block mb-3 underline decoration-secondary-fixed decoration-4 underline-offset-4 italic" style="">Data over Intuition</span>
-<p class="text-on-surface-variant text-sm leading-relaxed" style="">Creative should be inspired, but decisions should be informed. I use A/B testing and engagement metrics to validate every design choice.</p>
+<span class="font-headline text-2xl text-on-surface block mb-3 underline decoration-secondary-fixed decoration-4 underline-offset-4 italic">Data over Intuition</span>
+<p class="text-on-surface-variant text-sm leading-relaxed">Creative should be inspired, but decisions should be informed. I use A/B testing and engagement metrics to validate every design choice.</p>
 </div>
 <div>
-<span class="font-headline text-2xl text-on-surface block mb-3 underline decoration-secondary-fixed decoration-4 underline-offset-4 italic" style="">Full-Funnel Flow</span>
-<p class="text-on-surface-variant text-sm leading-relaxed" style="">No asset exists in a vacuum. I design content that bridges the gap between discovery on social and conversion on-site, ensuring a seamless user journey.</p>
+<span class="font-headline text-2xl text-on-surface block mb-3 underline decoration-secondary-fixed decoration-4 underline-offset-4 italic">Full-Funnel Flow</span>
+<p class="text-on-surface-variant text-sm leading-relaxed">No asset exists in a vacuum. I design content that bridges the gap between discovery on social and conversion on-site, ensuring a seamless user journey.</p>
 </div>
 </div>
 </div>
@@ -246,27 +210,27 @@
 <aside class="md:col-span-4 flex flex-col gap-8">
 <!-- What I'm Interested In -->
 <div class="bg-secondary-fixed p-10 rounded-xl">
-<h3 class="font-headline text-3xl text-primary mb-8 leading-tight" style="">What I’m Interested In</h3>
+<h3 class="font-headline text-3xl text-primary mb-8 leading-tight">What I’m Interested In</h3>
 <ul class="space-y-6">
-<li class="flex gap-4" style="">
-<span class="material-symbols-outlined text-primary shrink-0 mt-0.5" style="">sentiment_satisfied</span>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">sentiment_satisfied</span>
 <div>
-<h4 class="font-label font-bold text-xs uppercase tracking-wider text-on-secondary-fixed mb-1" style="">Real Engagement</h4>
-<p class="text-on-secondary-fixed-variant text-sm" style="">Building communities that actually talk back, not just vanity follower counts.</p>
+<h4 class="font-label font-bold text-xs uppercase tracking-wider text-on-secondary-fixed mb-1">Real Engagement</h4>
+<p class="text-on-secondary-fixed-variant text-sm">Building communities that actually talk back, not just vanity follower counts.</p>
 </div>
 </li>
-<li class="flex gap-4" style="">
-<span class="material-symbols-outlined text-primary shrink-0 mt-0.5" style="">history_edu</span>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">history_edu</span>
 <div>
-<h4 class="font-label font-bold text-xs uppercase tracking-wider text-on-secondary-fixed mb-1" style="">Conversion Storytelling</h4>
-<p class="text-on-secondary-fixed-variant text-sm" style="">Crafting narratives that lead naturally and inevitably to a "Buy Now" button.</p>
+<h4 class="font-label font-bold text-xs uppercase tracking-wider text-on-secondary-fixed mb-1">Conversion Storytelling</h4>
+<p class="text-on-secondary-fixed-variant text-sm">Crafting narratives that lead naturally and inevitably to a "Buy Now" button.</p>
 </div>
 </li>
-<li class="flex gap-4" style="">
-<span class="material-symbols-outlined text-primary shrink-0 mt-0.5" style="">science</span>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">science</span>
 <div>
-<h4 class="font-label font-bold text-xs uppercase tracking-wider text-on-secondary-fixed mb-1" style="">Continuous Testing</h4>
-<p class="text-on-secondary-fixed-variant text-sm" style="">Finding the 'why' behind the click through relentless iterative testing.</p>
+<h4 class="font-label font-bold text-xs uppercase tracking-wider text-on-secondary-fixed mb-1">Continuous Testing</h4>
+<p class="text-on-secondary-fixed-variant text-sm">Finding the 'why' behind the click through relentless iterative testing.</p>
 </div>
 </li>
 </ul>
@@ -276,36 +240,21 @@
 </div>
 </main>
 <!-- Footer -->
-<footer class="w-full flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 bg-[#f2ede9] rounded-t-xl mt-12">
+<footer class="w-full flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 bg-surface-container rounded-t-xl mt-12">
 <div class="flex flex-col items-center md:items-start gap-2">
-<span class="font-headline italic text-lg text-primary" style="">Miyeong (Aerin) Yun</span>
-<span class="font-body text-[10px] uppercase tracking-widest text-on-surface-variant opacity-60" style="">© 2026 MIYEONG YUN. ALL RIGHTS RESERVED.</span>
+<span class="font-headline italic text-lg text-primary">Miyeong (Aerin) Yun</span>
+<span class="font-body text-[10px] uppercase tracking-widest text-on-surface-variant opacity-60">© 2026 MIYEONG YUN. ALL RIGHTS RESERVED.</span>
 </div>
 <div class="flex flex-col items-center gap-4">
-<span class="font-headline text-xl text-primary" style="">Content • CRM • Campaign Strategy</span>
+<span class="font-headline text-xl text-primary">Content • CRM • Campaign Strategy</span>
 <div class="flex gap-8">
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#" style="">LinkedIn</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#" style="">Instagram</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com" style="">Email</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#" style="">Resume</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#">LinkedIn</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#">Instagram</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#">Email</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#">Resume</a>
 </div>
 </div>
 </footer>
-<script>
-  function toggleMenu() {
-    const menu = document.getElementById('mobile-menu');
-    const button = document.querySelector('[aria-controls="mobile-menu"]');
-    const isHidden = menu.classList.contains('hidden');
 
-    menu.classList.toggle('hidden');
-    button.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
-  }
 
-  function closeMenu() {
-    const menu = document.getElementById('mobile-menu');
-    const button = document.querySelector('[aria-controls="mobile-menu"]');
-    menu.classList.add('hidden');
-    button.setAttribute('aria-expanded', 'false');
-  }
-</script>
 </body></html>
