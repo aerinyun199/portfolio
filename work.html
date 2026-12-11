@@ -1,11 +1,9 @@
-<!DOCTYPE html>
-
-<html class="light" lang="en" style=""><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet">
 <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
@@ -98,65 +96,31 @@
         }
     </style>
 </head>
-<body class="bg-background text-on-background font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
 <!-- TopNavBar (Synchronized with SCREEN_62) -->
-<nav class="fixed top-0 w-full bg-[#fdf8f4]/60 backdrop-blur-xl z-50">
-  <div class="flex justify-between items-center px-8 py-6">
-    <a href="index.html" class="text-2xl font-bold font-headline text-primary tracking-tight">
-      Miyeong (Aerin) Yun
-    </a>
-
-    <!-- Desktop Menu: 기존 위치/디자인 유지 -->
-    <div class="hidden md:flex gap-10 items-center">
-      <a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="index.html">About</a>
-      <a class="font-body text-sm uppercase tracking-widest text-primary border-b-2 border-primary/20 pb-1" href="work.html">Work</a>
-      <a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="insights.html">insights</a>
-      <a href="contact.html"
-         class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all">
-        Contact
-      </a>
-    </div>
-
-    <!-- Mobile Toggle -->
-    <button
-      class="md:hidden text-primary p-2"
-      onclick="toggleMenu()"
-      aria-label="Toggle menu"
-      aria-controls="mobile-menu"
-      aria-expanded="false">
-      <span class="material-symbols-outlined">menu</span>
-    </button>
-  </div>
-
-  <!-- Mobile Menu -->
-  <div id="mobile-menu" class="hidden md:hidden px-8 pb-6">
-    <div class="flex flex-col gap-4 pt-2 bg-[#fdf8f4]/95 backdrop-blur-xl">
-      <a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300 border-b border-primary/10 pb-3" href="index.html">About</a>
-      <a class="font-body text-sm uppercase tracking-widest text-primary border-b-2 border-primary/20 pb-1 hover:opacity-70 transition-opacity duration-300" href="work.html">Work</a>
-      <a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300 border-b border-primary/10 pb-3" href="insights.html">insights</a>
-      <a href="contact.html"
-         class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all text-center mt-2">
-        Contact
-      </a>
-    </div>
-  </div>
+<nav class="fixed top-0 w-full flex justify-between items-center px-8 py-6 bg-[#fdf8f4]/60 backdrop-blur-xl z-50">
+<div class="text-2xl font-bold font-headline text-primary tracking-tight">Miyeong (Aerin) Yun</div>
+<div class="hidden md:flex gap-10 items-center"><a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="#">About</a>
+<a class="font-body text-sm uppercase tracking-widest text-primary border-b-2 border-primary/20 pb-1" href="#">Work</a>
+<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant/70 hover:text-primary transition-colors duration-300" href="#">Insights</a>
+<button class="bg-primary text-on-primary px-8 py-2.5 rounded-full font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all">Contact</button></div>
 </nav>
 <main class="pt-32 pb-24 px-8 max-w-[1920px] mx-auto min-h-screen">
 <!-- Hero Section -->
 <header class="grid grid-cols-1 md:grid-cols-12 gap-12 items-end mb-20">
 <div class="md:col-span-8">
-<span class="font-label text-primary uppercase tracking-[0.3em] text-sm mb-4 block italic" style="">work</span>
-<h1 class="font-headline text-6xl md:text-[5.5rem] text-primary leading-[1.05] tracking-tight" style="">
-                    Projects built to drive action, not just <span class="italic underline decoration-secondary-fixed" style="">attention.</span>
+<span class="font-label text-primary uppercase tracking-[0.3em] text-sm mb-4 block italic">work</span>
+<h1 class="font-headline text-6xl md:text-[5.5rem] text-primary leading-[1.05] tracking-tight">
+                    Projects built to drive action, not just <span class="italic underline decoration-secondary-fixed">attention.</span>
 </h1>
-<p class="mt-12 font-body text-lg text-on-surface-variant max-w-xl leading-relaxed opacity-80" style="">
+<p class="mt-12 font-body text-lg text-on-surface-variant max-w-xl leading-relaxed opacity-80">
                     A collection of strategic marketing initiatives where data-driven insights meet editorial storytelling. Specializing in CRM, digital content, and brand elevation.
                 </p>
 </div>
 <div class="md:col-span-4 flex flex-col items-end text-right pb-4">
 <div class="space-y-1">
-<p class="font-headline text-3xl text-on-surface" style="">Miyeong (Aerin) Yun</p>
-<p class="font-label text-primary/60 text-[10px] uppercase tracking-[0.15em] font-bold" style="">CONTENT &amp; GROWTH MARKETING SPECIALIST</p>
+<p class="font-headline text-3xl text-on-surface">Miyeong (Aerin) Yun</p>
+<p class="font-label text-primary/60 text-[10px] uppercase tracking-[0.15em] font-bold">CONTENT &amp; GROWTH MARKETING SPECIALIST</p>
 </div>
 </div>
 </header>
@@ -165,42 +129,42 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
 <div class="lg:col-span-8 group">
 <div class="relative overflow-hidden rounded-xl aspect-[16/9] bg-surface-container mb-8">
-<img alt="Valentine Campaign" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Luxurious velvet red background with soft cinematic lighting, featuring elegant gift boxes and silk ribbons in a high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp8y_WhKLYqDsLKiYmPxTojqEwXcmzRLZc1HzxlFHHDc0eghBqpNmN0umq0JPS7J2MU5LClBkfWIPeWw2c6sLw_9K91BqobR1AcJhGi6nd9vxsYmae9Gv_eIVLC6vlsV8EHkWbz_JfT7xlV709I1yROP0XZLmX4NO1sDNEek-6MZjX8OCr3cUBe2IxNGj-syjwRkzL41s7flVKgjdK00y5XwNjk-kygKiYMaf-SD3rdLH4fPxDQKpOh6l1Z4ub_D-nGzGiuW-7zYPZ" style=""/>
+<img alt="Valentine Campaign" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Luxurious velvet red background with soft cinematic lighting, featuring elegant gift boxes and silk ribbons in a high-end editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp8y_WhKLYqDsLKiYmPxTojqEwXcmzRLZc1HzxlFHHDc0eghBqpNmN0umq0JPS7J2MU5LClBkfWIPeWw2c6sLw_9K91BqobR1AcJhGi6nd9vxsYmae9Gv_eIVLC6vlsV8EHkWbz_JfT7xlV709I1yROP0XZLmX4NO1sDNEek-6MZjX8OCr3cUBe2IxNGj-syjwRkzL41s7flVKgjdK00y5XwNjk-kygKiYMaf-SD3rdLH4fPxDQKpOh6l1Z4ub_D-nGzGiuW-7zYPZ">
 <div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
 </div>
 <div class="flex flex-wrap gap-3 mb-6">
-<span class="px-4 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-label uppercase tracking-wider" style="">Campaign</span>
-<span class="px-4 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-label uppercase tracking-wider" style="">CRM</span>
-<span class="px-4 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-label uppercase tracking-wider" style="">Content</span>
+<span class="px-4 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-label uppercase tracking-wider">Campaign</span>
+<span class="px-4 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-label uppercase tracking-wider">CRM</span>
+<span class="px-4 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-label uppercase tracking-wider">Content</span>
 </div>
-<h2 class="font-headline text-5xl text-primary mb-4 italic" style="">Valentine Campaign</h2>
-<p class="font-body text-lg text-on-surface-variant mb-8 max-w-2xl" style="">
+<h2 class="font-headline text-5xl text-primary mb-4 italic">Valentine Campaign</h2>
+<p class="font-body text-lg text-on-surface-variant mb-8 max-w-2xl">
                         Built a connected campaign where Instagram generated qualified traffic and CRM converted that seasonal attention into measurable revenue.
                     </p>
 <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
 <div class="p-6 bg-surface-container-low rounded-xl border-none">
-<p class="font-label text-xs uppercase text-on-surface-variant mb-2" style="">Instagram Link Clicks</p>
-<p class="font-headline text-3xl text-primary" style="">2,327</p>
+<p class="font-label text-xs uppercase text-on-surface-variant mb-2">Instagram Link Clicks</p>
+<p class="font-headline text-3xl text-primary">2,327</p>
 </div>
 <div class="p-6 bg-surface-container-low rounded-xl border-none">
-<p class="font-label text-xs uppercase text-on-surface-variant mb-2" style="">Email Revenue</p>
-<p class="font-headline text-3xl text-primary" style="">CA$70K+</p>
+<p class="font-label text-xs uppercase text-on-surface-variant mb-2">Email Revenue</p>
+<p class="font-headline text-3xl text-primary">CA$70K+</p>
 </div>
 <div class="p-6 bg-surface-container-low rounded-xl border-none col-span-2 md:col-span-1">
-<p class="font-label text-xs uppercase text-on-surface-variant mb-2" style="">Primary Role</p>
-<p class="font-body text-primary font-headline text-3xl" style="">Content · CRM · Paid Support</p>
+<p class="font-label text-xs uppercase text-on-surface-variant mb-2">Primary Role</p>
+<p class="font-body text-primary font-headline text-3xl">Content · CRM · Paid Support</p>
 </div>
-</div><a class="w-full mt-6 py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 text-center block" href="casestudy-valentine.html">View Case Study</a>
+</div><button class="w-full mt-6 py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300">View Case Study</button>
 </div>
 <div class="lg:col-span-4">
 <div class="bg-primary text-on-primary p-10 rounded-xl h-full flex flex-col justify-center">
-<span class="material-symbols-outlined text-secondary-fixed text-5xl mb-6" style="">auto_awesome</span>
-<h3 class="font-headline text-3xl mb-6 italic" style="">Why This Project Matters</h3>
-<p class="font-body text-lg leading-relaxed opacity-90" style="">
+<span class="material-symbols-outlined text-secondary-fixed text-5xl mb-6">auto_awesome</span>
+<h3 class="font-headline text-3xl mb-6 italic">Why This Project Matters</h3>
+<p class="font-body text-lg leading-relaxed opacity-90">
                             This project demonstrates that traffic alone does not drive revenue. By connecting Instagram acquisition with CRM conversion, the campaign created a full-funnel structure that turned clicks into measurable business impact.</p>
 <div class="mt-8 pt-8 border-t border-white/20">
-<p class="font-label text-xs uppercase tracking-widest opacity-70" style="">Strategic Core</p>
-<p class="font-headline text-xl mt-2 italic" style="">Acquisition × Conversion × Revenue</p>
+<p class="font-label text-xs uppercase tracking-widest opacity-70">Strategic Core</p>
+<p class="font-headline text-xl mt-2 italic">Acquisition × Conversion × Revenue</p>
 </div>
 </div>
 </div>
@@ -208,87 +172,79 @@
 </section>
 <!-- Project Grid -->
 <section class="mb-32">
-<h3 class="font-headline text-4xl text-primary mb-12 italic" style="">Additional Impact Cases</h3>
+<h3 class="font-headline text-4xl text-primary mb-12 italic">Additional Impact Cases</h3>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
 <!-- Card 1 -->
 <div class="group">
 <div class="aspect-video overflow-hidden rounded-xl bg-surface-container mb-6">
-<img alt="Koreanshop Content" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Top down view of colorful Korean gourmet food products arranged neatly on a warm cream surface with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXgQWpBSH9NTMeY4gsfn9-8VCQAHVQEJvaw1wpGyImS5AQKPDMEeq1yzbgq1N9UhbcwhcRip4wnG5oqkBMRe4IlYxYbNoWCArjaO6wd7xTnqrWG_VB6BpwkdM7g1XLNbj71B_QSpcNQXiGjpbEGpw_iP98I9yAaqj9bvOCmzgc45-UNTO6Aab1NV1Yk2_h6EhFHOcIdXA_Nd0h9K5KXzDxhMA4DtjlPf7b4XEwCKil_VMJifME8zNHtKtKJixoALL8ZZ0qKvwxeyvu" style=""/>
+<img alt="Koreanshop Content" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Top down view of colorful Korean gourmet food products arranged neatly on a warm cream surface with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXgQWpBSH9NTMeY4gsfn9-8VCQAHVQEJvaw1wpGyImS5AQKPDMEeq1yzbgq1N9UhbcwhcRip4wnG5oqkBMRe4IlYxYbNoWCArjaO6wd7xTnqrWG_VB6BpwkdM7g1XLNbj71B_QSpcNQXiGjpbEGpw_iP98I9yAaqj9bvOCmzgc45-UNTO6Aab1NV1Yk2_h6EhFHOcIdXA_Nd0h9K5KXzDxhMA4DtjlPf7b4XEwCKil_VMJifME8zNHtKtKJixoALL8ZZ0qKvwxeyvu">
 </div>
 <div class="flex gap-2 mb-4">
-<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full" style="">CRM</span>
-<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full" style="">Content Strategy</span>
+<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">CRM</span>
+<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Content Strategy</span>
 </div>
-<h4 class="font-headline text-2xl text-primary mb-2" style="">Koreanshop Content &amp; CRM</h4>
-<p class="font-body text-on-surface-variant text-sm mb-6" style="">Produced Instagram &amp; TikTok content and supported CRM campaigns to drive engagement.</p>
+<h4 class="font-headline text-2xl text-primary mb-2">Koreanshop Content &amp; CRM</h4>
+<p class="font-body text-on-surface-variant text-sm mb-6">Produced Instagram &amp; TikTok content and supported CRM campaigns to drive engagement.</p>
 <div class="justify-between items-center pt-4 border-t border-surface-container-highest"><div class="w-full space-y-4">
 <div class="flex justify-between items-center">
-<div class="text-xs font-label text-on-surface-variant" style="">Role: <span class="font-bold" style="">Content &amp; CRM Execution</span></div>
+<div class="text-xs font-label text-on-surface-variant">Role: <span class="font-bold">Content &amp; CRM Execution</span></div>
 </div>
-<a class="w-full mt-6 py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 text-center block" href="https://lava-cemetery-eae.notion.site/Aerin-s-Portfolio-22220fb23c068018b643f210ad1120e4?source=copy_link" target="_blank">
-  View Case Study
-</a>
+<button class="w-full py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300"><span style="color: rgb(132, 53, 73); background-color: rgb(253, 248, 244);">View Case Study</span></button>
 </div></div>
 </div>
 <!-- Card 2 -->
 <div class="group">
 <div class="aspect-video overflow-hidden rounded-xl bg-surface-container mb-6">
-<img alt="BAPBO Rebranding" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Minimalist brand identity design mockup showing logo on business cards and stationary with a sophisticated pink and deep red color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAagJlEAUC8jIx8qOZNX4ij0Dlb2C-SVftppflwMApX4HC-zyD7LMS1iRjpVC6x9iZYPjroILbBAKzKzehQjlIRbKBBT7i9G8h_AhBle17d3bBeajh1NbsnxMFiRisf6IYUXQsZEMn6Mylm83LbJQaqHU7LwyPbpFaqoYFeeMelFtmaviiQlIrfAW9LpfPD5QvlGJqCJ336s4a9DLngijixvmtr8cLPgDybcgKqEgUnfkNyTYY-9A75xJJezqAUI7FsxsUhuc_JyCCb" style=""/>
+<img alt="BAPBO Rebranding" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Minimalist brand identity design mockup showing logo on business cards and stationary with a sophisticated pink and deep red color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAagJlEAUC8jIx8qOZNX4ij0Dlb2C-SVftppflwMApX4HC-zyD7LMS1iRjpVC6x9iZYPjroILbBAKzKzehQjlIRbKBBT7i9G8h_AhBle17d3bBeajh1NbsnxMFiRisf6IYUXQsZEMn6Mylm83LbJQaqHU7LwyPbpFaqoYFeeMelFtmaviiQlIrfAW9LpfPD5QvlGJqCJ336s4a9DLngijixvmtr8cLPgDybcgKqEgUnfkNyTYY-9A75xJJezqAUI7FsxsUhuc_JyCCb">
 </div>
 <div class="flex gap-2 mb-4">
-<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full" style="">Rebranding</span>
-<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full" style="">Visual ID</span>
+<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Rebranding</span>
+<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Visual ID</span>
 </div>
-<h4 class="font-headline text-2xl text-primary mb-2" style="">BAPBO Rebranding</h4>
-<p class="font-body text-on-surface-variant text-sm mb-6" style="">Developed and applied a localized visual identity across in-store design and social content.</p>
+<h4 class="font-headline text-2xl text-primary mb-2">BAPBO Rebranding</h4>
+<p class="font-body text-on-surface-variant text-sm mb-6">Developed and applied a localized visual identity across in-store design and social content.</p>
 <div class="justify-between items-center pt-4 border-t border-surface-container-highest"><div class="w-full space-y-4">
 <div class="flex justify-between items-center">
-<div class="text-xs font-label text-on-surface-variant" style="">Role: <span class="font-bold" style="">Branding &amp; Visual Design</span></div>
+<div class="text-xs font-label text-on-surface-variant">Role: <span class="font-bold">Branding &amp; Visual Design</span></div>
 </div>
-<a class="w-full mt-6 py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 text-center block" href="https://lava-cemetery-eae.notion.site/Aerin-s-Portfolio-22220fb23c068018b643f210ad1120e4?source=copy_link" target="_blank">
-  View Case Study
-</a>
+<a class="inline-block text-center w-full py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300" href="bapbo.html"><span style="color: rgb(132, 53, 73); background-color: rgb(253, 248, 244);">View Case Study</span></a>
 </div></div>
 </div>
 <!-- Card 3 -->
 <div class="group">
 <div class="aspect-video overflow-hidden rounded-xl bg-surface-container mb-6">
-<img alt="Twelve Food Truck" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Stylized night photo of a modern food truck with neon lights reflecting on wet pavement in a trendy urban setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCO3_kNo_rLWrP-xwDWD_SrIPAEsVkbVwrQXKmb6IYUrVyIKay3dOp3QZqjUvi1sPFqEI-JF6ygdzD0Up6ze8F3xAjE_8CtX8VzY9_7gh0rsIg8xB3U0pK8YssbI158mrc_-STmIqmcmGYXku3Zl02L3EX31-hVaHc54QKQzKzno35UHOO7eS9So2rSx_GeYJfFOxfMwtS6cnWxipHFfQ3fs2M3bHN9yMmvXAW1SsdiH2z2XTUm0F6Zs9Esuhyrzj0s4gAVpoljRzX" style=""/>
+<img alt="Twelve Food Truck" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Stylized night photo of a modern food truck with neon lights reflecting on wet pavement in a trendy urban setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCO3_kNo_rLWrP-xwDWD_SrIPAEsVkbVwrQXKmb6IYUrVyIKay3dOp3QZqjUvi1sPFqEI-JF6ygdzD0Up6ze8F3xAjE_8CtX8VzY9_7gh0rsIg8xB3U0pK8YssbI158mrc_-STmIqmcmGYXku3Zl02L3EX31-hVaHc54QKQzKzno35UHOO7eS9So2rSx_GeYJfFOxfMwtS6cnWxipHFfQ3fs2M3bHN9yMmvXAW1SsdiH2z2XTUm0F6Zs9Esuhyrzj0s4gAVpoljRzX">
 </div>
 <div class="flex gap-2 mb-4">
-<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full" style="">Launch</span>
-<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full" style="">Social Media</span>
+<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Launch</span>
+<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Social Media</span>
 </div>
-<h4 class="font-headline text-2xl text-primary mb-2" style="">Twelve Food Truck Launch</h4>
-<p class="font-body text-on-surface-variant text-sm mb-6" style="">Supported launch marketing through social content, visual design, and on-site materials.</p>
+<h4 class="font-headline text-2xl text-primary mb-2">Twelve Food Truck Launch</h4>
+<p class="font-body text-on-surface-variant text-sm mb-6">Supported launch marketing through social content, visual design, and on-site materials.</p>
 <div class="justify-between items-center pt-4 border-t border-surface-container-highest"><div class="w-full space-y-4">
 <div class="flex justify-between items-center">
-<div class="text-xs font-label text-on-surface-variant" style="">Role: <span class="font-bold" style="">Content &amp; Visual Design</span></div>
+<div class="text-xs font-label text-on-surface-variant">Role: <span class="font-bold">Content &amp; Visual Design</span></div>
 </div>
-<a class="w-full mt-6 py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 text-center block" href="https://lava-cemetery-eae.notion.site/Aerin-s-Portfolio-22220fb23c068018b643f210ad1120e4?source=copy_link" target="_blank">
-  View Case Study
-</a>
+<a class="inline-block text-center w-full py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300" href="work.html"><span style="color: rgb(132, 53, 73); background-color: rgb(253, 248, 244);">View Case Study</span></a>
 </div></div>
 </div>
 <!-- Card 4: Broadcast Content Experience -->
 <div class="group">
 <div class="aspect-video overflow-hidden rounded-xl bg-surface-container mb-6 relative">
 <div class="absolute inset-0 bg-primary/5 flex items-center justify-center">
-<span class="material-symbols-outlined text-primary/20 text-8xl" style='font-variation-settings: "FILL" 1;'>live_tv</span>
+<span class="material-symbols-outlined text-primary/20 text-8xl" style="font-variation-settings: &quot;FILL&quot; 1;">live_tv</span>
 </div>
-<img alt="Broadcast Content" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80" data-alt="Cinematic studio environment with professional monitor screens displaying text and editing timelines in a dark, atmospheric setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBlk68MPaFrRlqZi6-vIH_NgTeE0FW_hFr6UACPCiWC0r8yuEVBhOeGCIHbYV1lkSFIRWYvj4ldAwp6otPE58fHEoX3GRzHl3mi92ok05BHx6p3l8LabjG8FVthqjALMLDtBfyUewY8Y7Ggp_ytnDHUysvJtN13TlMidgXFuuTRYhn9qzJI87w0lBOyaH2mdIOjBghA_AmeqqL9_urrd7zhs5CsuVrSmsMntdAyo2oeYPf5dlMMdaOmllwgqQ_hl9Bo-NPHQEhNDJH" style=""/>
+<img alt="Broadcast Content" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80" data-alt="Cinematic studio environment with professional monitor screens displaying text and editing timelines in a dark, atmospheric setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBlk68MPaFrRlqZi6-vIH_NgTeE0FW_hFr6UACPCiWC0r8yuEVBhOeGCIHbYV1lkSFIRWYvj4ldAwp6otPE58fHEoX3GRzHl3mi92ok05BHx6p3l8LabjG8FVthqjALMLDtBfyUewY8Y7Ggp_ytnDHUysvJtN13TlMidgXFuuTRYhn9qzJI87w0lBOyaH2mdIOjBghA_AmeqqL9_urrd7zhs5CsuVrSmsMntdAyo2oeYPf5dlMMdaOmllwgqQ_hl9Bo-NPHQEhNDJH">
 </div>
 <div class="flex gap-2 mb-4">
-<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full" style="">Content</span>
-<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full" style="">Motion Graphics</span>
+<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Content</span>
+<span class="px-3 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase rounded-full">Motion Graphics</span>
 </div>
-<h4 class="font-headline text-2xl text-primary mb-2" style="">Broadcast Content Experience</h4>
-<p class="font-body text-on-surface-variant text-sm mb-6 leading-relaxed" style="">10 years of experience in high-speed content production and visual storytelling.</p>
+<h4 class="font-headline text-2xl text-primary mb-2">Broadcast Content Experience</h4>
+<p class="font-body text-on-surface-variant text-sm mb-6 leading-relaxed">10 years of experience in high-speed content production and visual storytelling.</p>
 <div class="space-y-4 pt-4 border-t border-surface-container-highest">
-<div class="text-xs font-label text-on-surface-variant" style="">Role: <span class="font-bold" style="">Real-time content production, motion graphics, visual storytelling</span></div>
-<a class="w-full mt-6 py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300 text-center block" href="https://lava-cemetery-eae.notion.site/Aerin-s-Portfolio-22220fb23c068018b643f210ad1120e4?source=copy_link" target="_blank">
-  View Case Study
-</a>
+<div class="text-xs font-label text-on-surface-variant">Role: <span class="font-bold">Real-time content production, motion graphics, visual storytelling</span></div>
+<a class="inline-block text-center w-full py-3 border border-primary text-primary font-headline italic rounded-full hover:bg-primary hover:text-on-primary transition-colors duration-300" href="work.html"><span style="color: rgb(132, 53, 73); background-color: rgb(253, 248, 244);">View Case Study</span></a>
 </div>
 </div>
 </div>
@@ -296,50 +252,35 @@
 <!-- CTA Section -->
 <section class="mb-32 text-center py-24 bg-[#f2ede9] rounded-[32px] relative overflow-hidden">
 <div class="absolute -top-12 -left-12 opacity-10">
-<span class="material-symbols-outlined text-9xl text-primary" style='font-variation-settings: "FILL" 1;'>edit_square</span>
+<span class="material-symbols-outlined text-9xl text-primary" style="font-variation-settings: &quot;FILL&quot; 1;">edit_square</span>
 </div>
 <div class="relative z-10 px-8">
-<h2 class="font-headline text-4xl md:text-5xl text-primary mb-6 italic leading-tight" style="">If you’re looking for a marketer who can turn content into revenue, let’s talk.</h2>
-<p class="font-body text-on-surface-variant max-w-xl mx-auto mb-10 text-lg leading-relaxed" style="">
+<h2 class="font-headline text-4xl md:text-5xl text-primary mb-6 italic leading-tight">If you’re looking for a marketer who can turn content into revenue, let’s talk.</h2>
+<p class="font-body text-on-surface-variant max-w-xl mx-auto mb-10 text-lg leading-relaxed">
                     Every metric has a story. I’m happy to walk you through the data architectures and creative processes that made these numbers possible.
                 </p>
-<button class="bg-[#843549] text-on-primary px-10 py-5 rounded-[32px] font-headline text-xl italic hover:opacity-90 transition-colors scale-98-on-click" onclick="window.location.href='contact.html'" style="">
+<button class="bg-[#843549] text-on-primary px-10 py-5 rounded-[32px] font-headline text-xl italic hover:opacity-90 transition-colors scale-98-on-click">
                     Request Full Case Studies
                 </button>
 </div>
 </section>
 </main>
 <!-- Footer (Synchronized with SCREEN_62) -->
-<footer class="w-full flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 bg-[#f2ede9] rounded-t-xl mt-12">
+<footer class="w-full flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 bg-surface-container rounded-t-xl mt-12">
 <div class="flex flex-col items-center md:items-start gap-2">
-<span class="font-headline italic text-lg text-primary" style="">Miyeong (Aerin) Yun</span>
-<span class="font-body text-[10px] uppercase tracking-widest text-on-surface-variant opacity-60" style="">© 2026 MIYEONG YUN. ALL RIGHTS RESERVED.</span>
+<span class="font-headline italic text-lg text-primary">Miyeong (Aerin) Yun</span>
+<span class="font-body text-[10px] uppercase tracking-widest text-on-surface-variant opacity-60">© 2026 MIYEONG YUN. ALL RIGHTS RESERVED.</span>
 </div>
 <div class="flex flex-col items-center gap-4">
-<span class="font-headline text-xl text-primary" style="">Content • CRM • Campaign Strategy</span>
+<span class="font-headline text-xl text-primary">Content • CRM • Campaign Strategy</span>
 <div class="flex gap-8">
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#" style="">LinkedIn</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#" style="">Instagram</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="mailto:aerinyun199@gmail.com" style="">Email</a>
-<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#" style="">Resume</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#">LinkedIn</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#">Instagram</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#">Email</a>
+<a class="font-body text-xs uppercase tracking-widest text-primary hover:opacity-70 transition-opacity" href="#">Resume</a>
 </div>
 </div>
 </footer>
-<script>
-  function toggleMenu() {
-    const menu = document.getElementById('mobile-menu');
-    const button = document.querySelector('[aria-controls="mobile-menu"]');
-    const isHidden = menu.classList.contains('hidden');
 
-    menu.classList.toggle('hidden');
-    button.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
-  }
 
-  function closeMenu() {
-    const menu = document.getElementById('mobile-menu');
-    const button = document.querySelector('[aria-controls="mobile-menu"]');
-    menu.classList.add('hidden');
-    button.setAttribute('aria-expanded', 'false');
-  }
-</script>
 </body></html>
